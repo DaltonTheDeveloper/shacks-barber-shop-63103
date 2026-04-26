@@ -1,0 +1,32 @@
+{
+  "name": "Shack\u2019s Barber Shop",
+  "tagline": "Classic Cuts, Fresh Fades, True Saint Louis Style",
+  "about": "Shack's Barber Shop is your authentic Saint Louis spot for sharp haircuts and genuine good times. We're more than just a chair; we're a neighborhood hub where folks gather for fresh fades, classic cuts, and friendly conversation. Our experienced barbers take pride in their craft, delivering precision and style tailored to you. We believe in honest work, a warm welcome, and ensuring every client walks out feeling their absolute best. Come experience the true spirit of a St. Louis barber shop.",
+  "services": [
+    {
+      "name": "Classic Men's Haircut",
+      "description": "Experience a precision haircut tailored to your style. Whether you prefer a classic look or a modern fade, our barbers provide expert craftsmanship and attention to detail for a truly fresh finish."
+    },
+    {
+      "name": "Traditional Hot Lather Shave",
+      "description": "Treat yourself to our classic hot lather shave. Enjoy warm towels, expert straight razor precision, and a soothing post-shave treatment. You'll leave feeling incredibly smooth, refreshed, and perfectly groomed."
+    },
+    {
+      "name": "Beard Trim & Shape",
+      "description": "Maintain a sharp, well-groomed beard with our specialized trimming and shaping. We meticulously sculpt and refine your facial hair, ensuring crisp lines and a distinguished look that perfectly complements your style."
+    }
+  ],
+  "phone": "+13144367006",
+  "address": "1724 Olive Street, Saint Louis, MO, 63103",
+  "city": "Saint Louis",
+  "state": "MO",
+  "zip": "63103",
+  "rating": null,
+  "review_count": 0,
+  "colors": {
+    "primary": "#999a93",
+    "accent": "#309f89"
+  },
+  "recommended_domain": "shacksbarbershop.us",
+  "template": "bold"
+}
